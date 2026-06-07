@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VeritasAI</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="test-check">
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+       <div class="logo">
+
+
+        <div class="logo-circle">
+            <i class="fas fa-newspaper"></i>
+        </div>
+
+        <span>VeritasAI</span>
+
+        </div>
+
+        <ul class="nav-links">
+
+    <li><a href="#detect">Detect</a></li>
+
+    <li><a href="#features">Features</a></li>
+
+    <li><a href="#workflow">How It Works</a></li>
+
+
+
+    <li><a href="#about">About</a></li>
+
+</ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <!-- <div class="hero-badge">
+            AI-Powered News Verification Platform
+        </div> -->
+
+        <h1>
+            Fake News <br>
+            <span>Detection System</span>
+        </h1>
+
+        <p>
+            Detect misinformation instantly.
+        </p>
+
+        <a href="#detect" class="hero-btn">
+            Try Detection
+        </a>
+
+    </section>
+
+    <!-- DETECTION SECTION -->
+
+    <section class="detect-section" id="detect">
+
+        <div class="detect-left">
+
+            <h2>Detect Misinformation With Confidence</h2>
+
+            <p>
+                Paste any news article or headline and our AI model will classify
+                whether the content is REAL or FAKE.
+            </p>
+
+            <!-- <div class="stats-box">
+
+                <div class="stat-card">
+                    <h3>95%</h3>
+                    <p>Accuracy</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>TF-IDF</h3>
+                    <p>Engine</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Real-Time</h3>
+                    <p>Prediction</p>
+                </div> -->
+
+            </div>
+
+        </div>
+
+        <div class="detect-right">
+
+            <textarea id="newsInput"
+                placeholder="Paste article text here..."></textarea>
+
+            <button id="analyzeBtn">
+                <i class="fas fa-search"></i>
+                Analyze Article
+            </button>
+
+            <div id="loading" class="hidden">
+                Analyzing article...
+            </div>
+
+            <!-- RESULT SECTION -->
+
+            <div id="resultSection" class="hidden">
+
+                <div class="result-top">
+
+                    <div id="resultIcon" class="result-icon">
+                        <i class="fas fa-circle-check"></i>
+                    </div>
+
+                    <h3 id="predictionText"></h3>
+
+                </div>
+
+                <div class="meter-box">
+                    <div class="confidence-text-container" style="display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: 500;">
+                        <span>Confidence Level:</span>
+                        <span id="confidenceValue">0%</span>
+                    </div>
+                    <div class="meter-bg">
+                        <div id="confidenceBar" class="meter-fill"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <!-- FEATURES -->
+
+<section class="features" id="features">
+
+    <h2>Why Use VeritasAI?</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Fast Detection</h3>
+            <p>Analyze news articles within seconds.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Trusted Results</h3>
+            <p>Helps identify misleading online content.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-laptop"></i>
+            <h3>Easy To Use</h3>
+            <p>Simple interface designed for everyone.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-globe"></i>
+            <h3>Smart Verification</h3>
+            <p>Supports quick verification of digital news.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- HOW IT WORKS -->
+
+<section class="how-section-new" id="workflow">
+
+    <h2>How It Works</h2>
+
+    <div class="timeline-new">
+
+        <div class="timeline-step-new">
+
+            <div class="timeline-icon-new">
+                <i class="fas fa-paste"></i>
+            </div>
+
+            <h3>Paste Article</h3>
+
+            <p>
+                Enter any news article or headline into the detection box.
+            </p>
+
+        </div>
+
+        <div class="timeline-line"></div>
+
+        <div class="timeline-step">
+
+            <div class="timeline-icon-new">
+                <i class="fas fa-search"></i>
+            </div>
+
+            <h3>Analyze Content</h3>
+
+            <p>
+                VeritasAI checks the content instantly for credibility signals.
+            </p>
+
+        </div>
+
+        <div class="timeline-line"></div>
+
+        <div class="timeline-step-new">
+
+            <div class="timeline-icon-new">
+                <i class="fas fa-check-circle"></i>
+            </div>
+
+            <h3>Get Result</h3>
+
+            <p>
+                Receive a quick REAL or FAKE prediction with confidence score.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2>About The Project</h2>
+
+        <div class="about-box">
+
+    <p>
+        VeritasAI helps users quickly verify whether a news article
+        may contain misleading or unreliable information.
+    </p>
+
+    <p>
+        The platform provides a simple and user-friendly way
+        to analyze online content instantly.
+    </p>
+
+    <p>
+        Designed with a clean interface and real-time response system,
+        VeritasAI makes news verification fast and accessible.
+    </p>
+
+</div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
